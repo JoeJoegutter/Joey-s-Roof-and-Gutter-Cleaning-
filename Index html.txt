@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProFlow Gutter Cleaning | Professional Local Service</title>
+    <style>
+        /* Basic styling to make it look professional immediately */
+        body { font-family: sans-serif; line-height: 1.6; color: #333; margin: 0; }
+        header { background: #004a99; color: white; padding: 1rem; text-align: center; }
+        .hero { background: #f4f4f4; padding: 4rem 2rem; text-align: center; }
+        .cta-button { background: #ffcc00; color: #333; padding: 1rem 2rem; text-decoration: none; font-weight: bold; border-radius: 5px; }
+        .services, .contact { padding: 2rem; max-width: 800px; margin: auto; }
+        footer { background: #333; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+        .badge { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ProFlow Gutter Cleaning</h1>
+        <p>Serving [Your City] & Surrounding Areas</p>
+    </header>
+
+    <section class="hero">
+        <h2>Don't Risk a Fall—Give Us a Call!</h2>
+        <p>Professional debris removal, downspout flushing, and minor repairs.</p>
+        <br>
+        <a href="#quote" class="cta-button">GET A FREE QUOTE</a>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li><strong>Full Gutter Cleaning:</strong> Manual debris removal and bagging.</li>
+            <li><strong>Downspout Testing:</strong> We ensure water flows away from your foundation.</li>
+            <li><strong>Minor Repairs:</strong> Re-securing loose brackets and sealing leaks.</li>
+            <li><strong>Roof Inspection:</strong> A complimentary visual check with every job.</li>
+        </ul>
+        <p class="badge">✓ Fully Licensed & Insured</p>
+    </section>
+
+    <section id="quote" class="contact">
+        <h2>Request Your Estimate</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required style="width:100%; padding:8px;"><br><br>
+            
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required style="width:100%; padding:8px;"><br><br>
+            
+            <label for="address">Property Address:</label><br>
+            <textarea id="address" name="address" style="width:100%; padding:8px;"></textarea><br><br>
+            
+            <button type="submit" class="cta-button" style="border:none; cursor:pointer; width:100%;">SEND REQUEST</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ProFlow Gutter Cleaning | Licensed & Insured | Call: (555) 123-4567</p>
+    </footer>
+
+</body>
+</html>
